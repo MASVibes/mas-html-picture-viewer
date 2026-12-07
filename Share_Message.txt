@@ -1,0 +1,18 @@
+Built-in OS picture viewers (Windows Photos / macOS Preview) always feel sluggish and lack features — especially with big folders or camera RAW files — so I built my own lightweight HTML picture viewer for us to use: *MAS HTML Picture Viewer* (works on both Windows & macOS, zero install!).
+
+*What's inside:*
+• Opens almost anything — JPEG, PNG, WebP, HEIC, TIFF, PSD, and Camera RAW (NEF, CR2, CR3, ARW, DNG, etc.)
+• Works on whole folders OR standalone pictures (or just Drag & Drop)
+• Fast left-side thumbnail rail, 1:1 Contact Sheet grid (`G`), and smooth zoom/pan
+• Live *RGB Histogram* & full Camera *EXIF* inspector (`I`)
+• Auto *GPS Location* detection — top bar lights up *GREEN* if coordinates exist (click for an interactive *ESRI Satellite map*) or *RED* if no location data
+• Hover *Magnifier Loupe* (`L`), Composition Grids (`#`), *Dark/Light mode* (`D`), Slideshow (`S`), and quick exposure/contrast/color tweaks
+• Built-in *Snapshot & Crop tool* (`C` / `X`) — capture full frame, zoomed view, or custom crop and copy/download/save instantly
+
+*How to use:*
+1. Unzip `MAS_HTML_Picture_Viewer_Shareable.zip`
+2. Just double-click `MAS_HTML_Picture_Viewer.html` to open it right in your browser (works offline on Windows & macOS!)
+3. Or for full local RAW/HEIC/native-picker power: double-click `Open MAS Picture Viewer (Windows).bat` on Windows, or `Open MAS Picture Viewer.command` on macOS.
+
+Enjoy! — MAS
+Copyright (c) 2026 MAS. All Rights Reserved.
