@@ -1,3 +1,7 @@
+<p align="center">
+  <img alt="MAS HTML Picture Viewer" src="https://raw.githubusercontent.com/MASVibes/MASVibes/main/assets/repo-header-viewer.png" width="100%" />
+</p>
+
 # MAS HTML Picture Viewer
 
 > **Zero-install tools built for real-world workflows.**
